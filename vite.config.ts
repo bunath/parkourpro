@@ -8,6 +8,9 @@ export default defineConfig({
   server: {
     port: 1420,
     strictPort: true,
+    watch: {
+      ignored: ["**/.git/**", "**/node_modules/**", "**/src-tauri/target/**"],
+    },
   },
   test: {
     environment: "node",
